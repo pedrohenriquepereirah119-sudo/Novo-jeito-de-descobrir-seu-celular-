@@ -1,0 +1,7 @@
+body{font-family:Arial;padding:15px;background:#f5f5f5;}
+h1{text-align:center;}
+#searchBox{width:100%;padding:12px;border-radius:8px;border:1px solid #aaa;margin-bottom:10px;}
+button{width:100%;padding:12px;background:#1565ff;color:white;border:none;border-radius:8px;margin-bottom:15px;font-size:16px;}
+.card{background:white;padding:12px;margin-bottom:12px;border-radius:8px;display:flex;gap:12px;box-shadow:0 0 5px #ccc;}
+.card img{width:80px;height:80px;object-fit:cover;}
+.card a{display:block;color:#1565ff;margin-top:5px;}
